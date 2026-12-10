@@ -46,6 +46,7 @@
       <a href="musica.html">música</a>
       <a href="fotos.html">fotos</a>
       <a href="cartas.html">cartas</a>
+      <a href="juegos.html">juegos</a>
     </nav>
   </header>
 
@@ -53,25 +54,126 @@
     <div class="wrap">
 
       <section class="hero">
-        <p class="eyebrow" data-bind="home.eyebrow">una cosita que hice</p>
+        <div class="hero-copy">
+          <p class="eyebrow" data-bind="home.eyebrow">una cosita que hice</p>
 
-        <h1 class="hero-title">
-          <span class="title-lead" data-bind="her.greeting">Para mi</span>
-          <span id="heroWord">osita</span>
-        </h1>
+          <h1 class="hero-title">
+            <span class="title-lead" data-bind="her.greeting">Para mi</span>
+            <span id="heroWord">osita</span>
+          </h1>
 
-        <div class="phrase-slot" id="phrases" aria-live="polite"></div>
+          <div class="phrase-slot" id="phrases" aria-live="polite"></div>
 
-        <div class="hero-foot">
-          <a class="btn btn-solid" href="musica.html">
-            <span aria-hidden="true">♫</span> ¡Dale Play Bebe!
-          </a>
-          <p class="hero-meta">
-            <span data-counter="sentence"></span><span class="serif-it">juntitos 🥺</span>
-            <br />
-            <span class="muted small" data-counter="monthly"></span>
-          </p>
+          <div class="hero-foot">
+            <a class="btn btn-solid" href="musica.html">
+              <span aria-hidden="true">♥</span> Dale Play, Bebe!
+            </a>
+            <p class="hero-meta">
+              <span data-counter="sentence"></span><span class="serif-it">juntitos 💕</span>
+              <br />
+              <span class="muted small" data-counter="monthly"></span>
+            </p>
+          </div>
         </div>
+
+        <figure class="hero-bouquet" data-reveal="bouquet" aria-label="Un ramo de flores para ti">
+          <canvas id="bouquetCanvas" role="img" aria-label="Ramo de flores animado"></canvas>
+
+          <!-- Ositos chibi -->
+          <div class="chibi-bears" aria-hidden="true">
+            <svg class="chibi-bear bear-white" viewBox="0 0 120 120" width="96" height="96" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="bw-face" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#fffaf7"/>
+                  <stop offset="100%" stop-color="#efe6db"/>
+                </radialGradient>
+                <radialGradient id="bw-ear" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#fffaf7"/>
+                  <stop offset="100%" stop-color="#eadfd2"/>
+                </radialGradient>
+              </defs>
+              <!-- orejas -->
+              <circle cx="30" cy="28" r="16" fill="url(#bw-ear)" stroke="#7d6f64" stroke-width="1.5"/>
+              <circle cx="90" cy="28" r="16" fill="url(#bw-ear)" stroke="#7d6f64" stroke-width="1.5"/>
+              <circle cx="30" cy="30" r="8" fill="#f2d8de"/>
+              <circle cx="90" cy="30" r="8" fill="#f2d8de"/>
+              <!-- cuerpo -->
+              <ellipse cx="60" cy="78" rx="34" ry="28" fill="url(#bw-face)" stroke="#7d6f64" stroke-width="1.5"/>
+              <!-- pancita -->
+              <ellipse cx="60" cy="82" rx="20" ry="16" fill="#fff6f0"/>
+              <!-- cabeza -->
+              <circle cx="60" cy="48" r="30" fill="url(#bw-face)" stroke="#7d6f64" stroke-width="1.5"/>
+              <!-- mejillas -->
+              <ellipse cx="42" cy="56" rx="6" ry="4" fill="#f2b8c9" opacity="0.7"/>
+              <ellipse cx="78" cy="56" rx="6" ry="4" fill="#f2b8c9" opacity="0.7"/>
+              <!-- hocico -->
+              <ellipse cx="60" cy="58" rx="10" ry="7" fill="#fff6f0" stroke="#d8cdc0" stroke-width="1"/>
+              <ellipse cx="60" cy="55" rx="4" ry="3" fill="#5a4a42"/>
+              <path d="M56 60 Q60 64 64 60" fill="none" stroke="#5a4a42" stroke-width="1.2" stroke-linecap="round"/>
+              <!-- ojos -->
+              <circle cx="48" cy="46" r="3.2" fill="#2a211c"/>
+              <circle cx="72" cy="46" r="3.2" fill="#2a211c"/>
+              <circle cx="49.2" cy="44.8" r="1.2" fill="#fff"/>
+              <circle cx="73.2" cy="44.8" r="1.2" fill="#fff"/>
+              <!-- bracitos -->
+              <ellipse cx="30" cy="78" rx="10" ry="7" fill="url(#bw-face)" stroke="#7d6f64" stroke-width="1.2" transform="rotate(-20 30 78)"/>
+              <ellipse cx="90" cy="78" rx="10" ry="7" fill="url(#bw-face)" stroke="#7d6f64" stroke-width="1.2" transform="rotate(20 90 78)"/>
+              <!-- patitas -->
+              <ellipse cx="46" cy="102" rx="10" ry="7" fill="#efe6db" stroke="#7d6f64" stroke-width="1.2"/>
+              <ellipse cx="74" cy="102" rx="10" ry="7" fill="#efe6db" stroke="#7d6f64" stroke-width="1.2"/>
+              <ellipse cx="46" cy="103" rx="5" ry="3.5" fill="#f2d8de"/>
+              <ellipse cx="74" cy="103" rx="5" ry="3.5" fill="#f2d8de"/>
+              <!-- corazoncito -->
+              <path d="M60 86 C60 83 56 81 56 84 C56 87 60 90 60 92 C60 90 64 87 64 84 C64 81 60 83 60 86Z" fill="#e8a9be"/>
+            </svg>
+
+            <svg class="chibi-bear bear-pink" viewBox="0 0 120 120" width="96" height="96" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="bp-face" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#f6dde6"/>
+                  <stop offset="100%" stop-color="#e8b9ca"/>
+                </radialGradient>
+                <radialGradient id="bp-ear" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#f6dde6"/>
+                  <stop offset="100%" stop-color="#e6b3c6"/>
+                </radialGradient>
+              </defs>
+              <!-- orejas -->
+              <circle cx="30" cy="28" r="16" fill="url(#bp-ear)" stroke="#9a6f80" stroke-width="1.5"/>
+              <circle cx="90" cy="28" r="16" fill="url(#bp-ear)" stroke="#9a6f80" stroke-width="1.5"/>
+              <circle cx="30" cy="30" r="8" fill="#f7c8d8"/>
+              <circle cx="90" cy="30" r="8" fill="#f7c8d8"/>
+              <!-- cuerpo -->
+              <ellipse cx="60" cy="78" rx="34" ry="28" fill="url(#bp-face)" stroke="#9a6f80" stroke-width="1.5"/>
+              <!-- pancita -->
+              <ellipse cx="60" cy="82" rx="20" ry="16" fill="#fdeef3"/>
+              <!-- cabeza -->
+              <circle cx="60" cy="48" r="30" fill="url(#bp-face)" stroke="#9a6f80" stroke-width="1.5"/>
+              <!-- mejillas -->
+              <ellipse cx="42" cy="56" rx="6" ry="4" fill="#f0a8bf" opacity="0.75"/>
+              <ellipse cx="78" cy="56" rx="6" ry="4" fill="#f0a8bf" opacity="0.75"/>
+              <!-- hocico -->
+              <ellipse cx="60" cy="58" rx="10" ry="7" fill="#fdeef3" stroke="#e2c2ce" stroke-width="1"/>
+              <ellipse cx="60" cy="55" rx="4" ry="3" fill="#5a3f48"/>
+              <path d="M56 60 Q60 64 64 60" fill="none" stroke="#5a3f48" stroke-width="1.2" stroke-linecap="round"/>
+              <!-- ojos -->
+              <circle cx="48" cy="46" r="3.2" fill="#2a211c"/>
+              <circle cx="72" cy="46" r="3.2" fill="#2a211c"/>
+              <circle cx="49.2" cy="44.8" r="1.2" fill="#fff"/>
+              <circle cx="73.2" cy="44.8" r="1.2" fill="#fff"/>
+              <!-- bracitos -->
+              <ellipse cx="30" cy="78" rx="10" ry="7" fill="url(#bp-face)" stroke="#9a6f80" stroke-width="1.2" transform="rotate(-20 30 78)"/>
+              <ellipse cx="90" cy="78" rx="10" ry="7" fill="url(#bp-face)" stroke="#9a6f80" stroke-width="1.2" transform="rotate(20 90 78)"/>
+              <!-- patitas -->
+              <ellipse cx="46" cy="102" rx="10" ry="7" fill="#eecddd" stroke="#9a6f80" stroke-width="1.2"/>
+              <ellipse cx="74" cy="102" rx="10" ry="7" fill="#eecddd" stroke="#9a6f80" stroke-width="1.2"/>
+              <ellipse cx="46" cy="103" rx="5" ry="3.5" fill="#f7c8d8"/>
+              <ellipse cx="74" cy="103" rx="5" ry="3.5" fill="#f7c8d8"/>
+              <!-- corazoncito -->
+              <path d="M60 86 C60 83 56 81 56 84 C56 87 60 90 60 92 C60 90 64 87 64 84 C64 81 60 83 60 86Z" fill="#d889a5"/>
+            </svg>
+          </div>
+        </figure>
       </section>
 
       <hr class="rule" />
@@ -105,5 +207,6 @@
   <script src="config.js"></script>
   <script src="tracks.js"></script>
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/bouquet.js"></script>
 </body>
 </html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+<title>Los juegos ♥</title>
+<meta name="description" content="Mini juegos hechos para ti, para sonreír un rato." />
+<meta name="theme-color" content="#f2eade" />
+<meta name="color-scheme" content="light" />
+<meta name="robots" content="noindex, nofollow" />
+
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+<link rel="stylesheet" href="assets/css/base.css" />
+<link rel="stylesheet" href="assets/css/juegos.css" />
+</head>
+
+<body data-page="juegos">
+
+  <header class="nav">
+    <a class="nav-mark" href="index.html"><span class="mark-heart">♥</span> <span data-bind="site.shortTitle">para ti</span></a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="index.html">casa</a>
+      <a href="musica.html">música</a>
+      <a href="fotos.html" class="nav-hide-xs">fotos</a>
+      <a href="cartas.html">cartas</a>
+      <a href="juegos.html" aria-current="page">juegos</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="games-head">
+      <p class="eyebrow">un ratito para jugar</p>
+      <h1 class="section-title games-title">Los <em>juegos</em></h1>
+      <p class="lede">Pequeños juegos hechos con cariño, para que sonrías un ratito. Elige uno y a jugar.</p>
+    </section>
+
+    <div class="games-menu" id="gamesMenu" aria-label="Elegir juego">
+      <button class="game-pick" type="button" data-game="memoria">
+        <span class="game-pick-icon">🃏</span>
+        <span class="game-pick-title">Memoria</span>
+        <span class="game-pick-desc">Encuentra las parejas.</span>
+      </button>
+      <button class="game-pick" type="button" data-game="corazones">
+        <span class="game-pick-icon">💗</span>
+        <span class="game-pick-title">Atrapa corazones</span>
+        <span class="game-pick-desc">Toca los corazones antes de que se vayan.</span>
+      </button>
+      <button class="game-pick" type="button" data-game="quiz">
+        <span class="game-pick-icon">✦</span>
+        <span class="game-pick-title">Quiz de nosotros</span>
+        <span class="game-pick-desc">Unas preguntitas con amor.</span>
+      </button>
+    </div>
+
+    <section class="game-panel" id="gamePanel" aria-live="polite">
+      <div class="game-panel-bar">
+        <button class="btn btn-ghost" id="backToMenu" type="button">← volver a los juegos</button>
+        <div class="game-panel-meta">
+          <span class="game-panel-name" id="gameName"></span>
+          <span class="game-panel-stat" id="gameStat"></span>
+        </div>
+      </div>
+
+      <!-- Memoria -->
+      <div class="game-view" id="game-memoria" hidden>
+        <p class="game-hint">Toca dos cartas para encontrar la pareja.</p>
+        <div class="memory-grid" id="memoryGrid"></div>
+        <div class="game-actions">
+          <button class="btn" id="memoryRestart" type="button">Reiniciar</button>
+        </div>
+      </div>
+
+      <!-- Atrapa corazones -->
+      <div class="game-view" id="game-corazones" hidden>
+        <p class="game-hint">Toca (o haz clic) en los corazones para atraparlos. Tienes 30 segundos.</p>
+        <div class="catch-wrap">
+          <div class="catch-hud">
+            <span>Puntos: <b id="catchScore">0</b></span>
+            <span>Tiempo: <b id="catchTime">30</b>s</span>
+            <button class="btn btn-ghost" id="catchStart" type="button">Empezar</button>
+          </div>
+          <canvas id="catchCanvas" width="800" height="500" aria-label="Juego atrapa corazones" role="img"></canvas>
+        </div>
+      </div>
+
+      <!-- Quiz -->
+      <div class="game-view" id="game-quiz" hidden>
+        <div class="quiz-card" id="quizCard">
+          <p class="quiz-progress" id="quizProgress"></p>
+          <h2 class="quiz-question" id="quizQuestion"></h2>
+          <div class="quiz-options" id="quizOptions"></div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+          <div class="game-actions">
+            <button class="btn" id="quizNext" type="button" hidden>Siguiente</button>
+            <button class="btn" id="quizRestart" type="button" hidden>Volver a jugar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="games-foot">
+      <p class="serif-it">Hecho para sacarte una sonrisa.</p>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span class="foot-time"><b data-counter="total">…</b> días juntos</span>
+    <a href="index.html">← volver a casa</a>
+    <a href="juegos.html">♥</a>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="tracks.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/juegos.js"></script>
+</body>
+</html>

@@ -6,7 +6,7 @@
    No sabés programar y no importa: sólo cambiá lo que está
    entre comillas. Después guardá y subí el archivo a GitHub.
 
-   ⚠️ Cuidado con borrar las comillas o las comas.
+   ⚠️  Cuidado con borrar las comillas o las comas.
       Si algo se rompe, se rompe SOLO este archivo — borrá lo que
       cambiaste y volvé a subirlo. El resto del sitio sigue andando.
    ============================================================= */
@@ -15,10 +15,10 @@ window.AMOR_CONFIG = {
 
   /* ---------- El sitio ---------- */
   site: {
-    title: "Para tí",                 // pestaña del navegador
-    shortTitle: "para tí",            // firma chica arriba a la izquierda
+    title: "Para ti",                 // pestaña del navegador
+    shortTitle: "para ti",            // firma chica arriba a la izquierda
     tagline: "hecho con todo mi corazón",
-    description: "Una casita en internet, hecha a mano, sólo para tí.",  // preview en WhatsApp
+    description: "Una casita en internet, hecha a mano, sólo para ti.",  // preview en WhatsApp
     accent: "rose"                     // "rose" | "amber" | "plum"  → color de acento
   },
 
@@ -41,7 +41,7 @@ window.AMOR_CONFIG = {
   /* ---------- Portada ---------- */
   home: {
     eyebrow: "una cosita que te hice",
-    intro: "Acá encontrás las canciones que me recuerdan a tí, y algunas cositas más que voy a ir sumando. Esta página ha tomado bastante tiempo, la hice yo, y de verdad la hice, a mano, lleva en desarrollo desde nuestro 1 año y 4 mes :3",
+    intro: "Acá encontrás las canciones que me recuerdan a ti, y algunas cositas más que voy a ir sumando. Esta página ha tomado bastante tiempo, la hice yo, y de verdad la hice, a mano, lleva en desarrollo desde nuestro 1 año y 4 mes :3",
     /* Frases que van apareciendo y desapareciendo despacio.
        Agregá o borrá líneas a gusto. Cuanto más personales, mejor. */
     phrases: [
@@ -62,15 +62,15 @@ window.AMOR_CONFIG = {
   modules: [
     {
       href: "musica.html",
-      icon: "♫",
+      icon: "♥",
       title: "La música",
       subtitle: "nuestra banda sonora mixta",
-      desc: "Las canciones que te dedico, listas para sonar, aunque se que no eres tan fan de las otras, gosela.",
+      desc: "Las canciones que te dedico, listas para sonar, aunque sé que no eres tan fan de las otras, gosela.",
       ready: true
     },
     {
       href: "fotos.html",
-      icon: "✿",
+      icon: "📷",
       title: "Las fotos",
       subtitle: "nosotros dos bebe",
       desc: "El álbum que todavía estoy armando, que te dije hace ratito bebe.",
@@ -82,6 +82,14 @@ window.AMOR_CONFIG = {
       title: "Las cartas",
       subtitle: "lo que no te digo",
       desc: "Cosas que se me ocurren de madrugada, ya no necesitarás ese grupo de whatsapp.",
+      ready: true
+    },
+    {
+      href: "juegos.html",
+      icon: "✦",
+      title: "Los juegos",
+      subtitle: "un ratito para jugar",
+      desc: "Mini juegos hechos para ti, para sonreír un rato y pasarla bonito.",
       ready: true
     }
   ],
